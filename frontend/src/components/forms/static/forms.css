@@ -1,0 +1,43 @@
+.register-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+#register-btn {
+    margin-top: 5%;
+    align-self: center;
+    color: white;
+    background-color: #4a90e2;
+    max-width: 100px;
+}
+
+@media (min-width: 456px) {
+    #email-break {
+        display: none;
+    }
+
+    #form-label {
+        width: 100%;
+        text-align: center;
+    }
+
+    #form-label input {
+        text-align: left;
+        margin-left: 2rem;
+        /*padding-left: 25px;*/
+    }
+
+    #form-label #email #password {
+        margin-left: 15%;
+    }
+}
+

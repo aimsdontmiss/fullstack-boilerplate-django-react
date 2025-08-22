@@ -1,0 +1,87 @@
+main {
+    padding: 4rem 4rem 6rem 4rem;
+    height: 130vh;
+
+}
+
+.home {
+    padding: 4rem 4rem 6rem 4rem;
+    height: 130vh;
+    margin-bottom: 10rem;
+
+}
+
+
+.cat-main {
+    padding: 2rem 4rem 2rem 4rem;
+    height: 88vh;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+}
+
+label {
+    padding: 0.5rem;
+}
+
+input {
+    margin-left: 3%;
+}
+
+#login-btn {
+    margin-top: 5%;
+    align-self: center;
+    color: white;
+    background-color: #4a90e2;
+    max-width: 100px;
+}
+
+
+
+@media (min-width: 768px) {
+    main {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 4rem 10rem 2rem 10rem;
+        /*width: 50%;*/
+        height: 127vh;
+        margin-top: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .home {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 4rem 10rem 2rem 10rem;
+        /*width: 50%;*/
+        height: 127vh;
+        margin-top: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .cat-main {
+        /*display: flex;*/
+        justify-content: center;
+        flex-direction: column;
+        padding-left: 20%;
+        /*height: 88vh;*/
+    }
+}
+/*.quote::before {*/
+/*    content: "“";*/
+/*    color: gray;*/
+/*    font-size: 2rem;*/
+/*}*/
+
+/*.quote::after {*/
+/*    content: "”";*/
+/*    color: gray;*/
+/*    font-size: 2rem;*/
+/*}*/
+

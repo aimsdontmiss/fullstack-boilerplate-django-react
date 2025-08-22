@@ -1,0 +1,112 @@
+/* nav.css */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top: 1.5rem;
+    border: black 3px;
+}
+
+nav a {
+    padding-top: 1rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links li a:hover {
+    color: #ff8a00;
+}
+
+.nav-logo {
+    display: flex;
+    position: absolute;
+    left: 2rem;
+    /*top: 33%;*/
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+    padding-right: 1rem;
+    margin-top: 0.4rem;
+}
+
+/* Hamburger button (hidden by default) */
+.hamburger {
+    display: none;
+    font-size: 1.25rem;
+    background-color: #2f4f4f;
+    cursor: pointer;
+    /*margin: -0.5rem 1.5rem 0rem 0rem;*/
+}
+
+/* Hidden checkbox */
+.menu-toggle {
+    display: none;
+}
+
+/* Nav links default (desktop) */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+        border: 2px solid #ff8a00;
+        border-radius: 11px;
+        margin: -0.5rem 1.5rem 0rem -1.5rem;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: row;
+        flex-wrap: wrap;
+        position: absolute;
+        top: 100%;
+        left: -0.75rem;
+        background: #2f4f4f;
+        width: 100%;
+        padding: 0.5rem 1rem 0.5rem 0rem;
+        border-top: 5px solid #ff8a00;
+    }
+
+    .nav-links li a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        /*padding-right: 2em;*/
+    }
+
+    /* Show nav when checkbox is checked */
+    .menu-toggle:checked + .hamburger + .nav-links {
+        display: flex;
+        flex-direction: row;
+        /*flex-wrap: wrap;*/
+        justify-content: center;
+    }
+}

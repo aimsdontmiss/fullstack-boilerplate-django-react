@@ -1,0 +1,69 @@
+/* header.css */
+
+header {
+    display: flex;
+    position: fixed;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: powderblue;
+    color: #ffc39a;
+    z-index: 1000;
+    padding: 1rem;
+    /*padding-bottom: 1rem;*/
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 1280px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    /*width: 19rem;*/
+    padding-top: 0.35rem;
+}
+
+.header-search {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0.5rem 0.5rem 0.5rem 5.5rem;
+    padding-left: 1.3rem;
+    width: 200px;
+}
+
+/* Optional: spacing for internal content */
+header p {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Prevent overlap of fixed header with page content */
+body {
+    padding-top: 30%; /* Adjust based on header height */
+}
+
+.header-main {
+    padding: 1rem 1.4rem 0rem 0.3rem;
+    margin-bottom: 0px;
+    /*width: 300px;*/
+
+}
+
+.search-icon {
+    position: static;
+    /*top: 6rem;*/
+    left: 12px;
+    width: 16px;
+    height: 16px;
+    /*transform: translateY(76%);*/
+    transform: translateX(6.7rem);
+    pointer-events: none;
+    margin-top: 11px;
+}
+
+@media (min-width: 768px) {
+    body {
+        padding-top: 15px; /* Adjust based on header height */
+    }
+}
