@@ -5,7 +5,7 @@ services:
       context: ./backend/main
     command: python manage.py runserver 0.0.0.0:8000
     volumes:
-      - ./backend/main:/app
+      - ./backend/main:/django
     ports:
       - "8000:8000"
     env_file:
@@ -34,7 +34,7 @@ services:
   #   ports:
   #     - "80:80"
   #   volumes:
-  #     - ./nginx.conf:/etc/nginx/nginx.conf:ro   # Optional: your custom config
+  #     - ./nginx.conf:/etc/nginx/nginx.conf:ro   # custom config file
   #     - ./html:/usr/share/nginx/html:ro         # backend media/static files
   #   restart: unless-stopped
   #   networks:

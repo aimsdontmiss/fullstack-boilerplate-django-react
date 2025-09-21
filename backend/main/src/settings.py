@@ -47,7 +47,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     # ADDITIONAL INSTALLED_APPS
-    'api',
+    'api.apps.ApiConfig',
     'rest_framework',
     'corsheaders',
     'rest_framework_simplejwt',
@@ -132,6 +132,22 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'src.wsgi.application'
+
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+        },
+    },
+    "loggers": {
+        "": {  # root logger
+            "handlers": ["console"],
+            "level": "INFO",  # change to DEBUG to see more
+        },
+    },
+}
 
 
 # Database settings

@@ -9,14 +9,18 @@ from rest_framework_simplejwt.views import (
 
 urlpatterns = [
 
-    path('', apiOverview, name='api-overview'),
+    path('', api_overview, name='api-overview'),
 
     path('v1/token/', MyTokenObtainPairView.as_view(), name='token_obtain_pair'),
     path('v1/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
     path('v1/token/verify/', TokenVerifyView.as_view(), name='token_verify'),
 
-    path('v1/user-list/', userList, name='user-list'),
-    path('v1/user-register/', userRegister, name='user-register'),
+    path('v1/user-list/', user_list, name='user-list'),
+    path('v1/user-register/', user_register, name='user-register'),
+
+    path('v1/book-list/', book_list, name='book-list'),
+    path('v1/book-create/', book_create, name='book-create'),
+    path('v1/book-detail/<str:slug>', book_create, name='book-detail'),
 
     # path('v1/get-token-yt/', get_csrf_token, name='get-token-yt'),
 
